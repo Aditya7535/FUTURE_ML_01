@@ -1,3 +1,6 @@
+App: https://futureml01-kn49ws8y6tpw9xwbwy3vbw.streamlit.app/
+
+
 Sales Forecasting Model & Web App
 A simple ML project that forecasts total daily sales using the Kaggle "Store Sales – Time Series Forecasting" dataset. It includes a command-line script for quick reports and an interactive Streamlit dashboard for stakeholders.
 What it does
