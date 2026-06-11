@@ -1,0 +1,24 @@
+# Ignore large Kaggle CSV files (GitHub blocks files >100MB)
+train.csv
+test.csv
+stores.csv
+oil.csv
+holidays_events.csv
+transactions.csv
+sample_submission.csv
+
+# Ignore python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environments
+venv/
+env/
+.env
+
+# Ignore Streamlit cache (optional but good practice)
+.streamlit/
+
+# Note: We DO want to commit `daily_sales_aggregated.csv` 
+# because it's tiny (<1MB) and the web app needs it to run instantly!
